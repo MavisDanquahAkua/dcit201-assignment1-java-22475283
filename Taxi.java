@@ -1,6 +1,6 @@
 
 /*
- * Name: [Your Full Name]
+ * Name: Mavis Danquah Akua
  * Student ID: 22475283
  * Question: 2 - Inheritance
  */
