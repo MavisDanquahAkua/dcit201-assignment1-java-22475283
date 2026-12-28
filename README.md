@@ -54,7 +54,7 @@ If the balance were public, other classes could change it directly without follo
 
 ### AI Usage
 
-AI tools were used to assist with code development, explain Java concepts and review the implementation.
+AI tools were used to assist with understanding Java concepts, developing the code, explaining errors and reviewing the implementation. The code was reviewed to help me understand how each part works.
 
 
 
