@@ -3,7 +3,7 @@
 **Name:** Mavis Danquah Akua
 **Student ID:** 22475283
 
-**GitHub Repository:** [Add your repository link]
+**GitHub Repository:** 
 
 ## Question 1: Encapsulation – Mobile Money Wallet
 
@@ -114,6 +114,33 @@ overridden method is final
 ```
 
 The error occurs because the method is declared final in the parent class, preventing subclasses from changing its implementation.
+
+
+
+
+
+## Question 3: Polymorphism (Staff Payroll)
+
+### Running the Program
+
+Open the `q3-polymorphism` folder and run:
+
+```bash
+javac *.java
+java PayrollTest
+```
+
+### Compile-Time Polymorphism
+
+Compile-time polymorphism is demonstrated through method overloading in the two `calculateBonus()` methods in the Payroll class. One method accepts an Employee object, while the other accepts an Employee object and a percentage.
+
+### Run-Time Polymorphism
+
+Run-time polymorphism is demonstrated through method overriding in the employee subclasses. The subclasses provide their own implementations of `calculatePay()` and `getRole()`.
+
+### Why Each Employee Prints the Correct Role
+
+Although the array is declared as `Employee[]`, it stores objects of different subclasses. Java determines the actual object type when an overridden method is called. Therefore, each employee displays the correct role and calculates the correct pay.
 
 
 
