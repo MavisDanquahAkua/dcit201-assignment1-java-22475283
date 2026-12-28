@@ -147,3 +147,44 @@ Although the array is declared as `Employee[]`, it stores objects of different s
 
 
 
+
+## Question 4: Abstraction (Student Notification Service)
+
+### Running the Program
+
+Open the `q4-abstraction` folder and run:
+
+```bash
+javac *.java
+java NotificationTest
+```
+
+### Why Notification Is an Abstract Class
+
+Notification is an abstract class because it provides common fields and methods that all notification types share. It also declares abstract methods that subclasses must implement. It cannot be instantiated directly because it represents a general notification rather than a specific notification channel.
+
+### Why Schedulable Is an Interface
+
+Schedulable is an interface because it defines a capability that different notification classes can implement. SMS and email notifications can be scheduled, but push notifications cannot. The interface allows this capability to be shared without forcing every notification type to support scheduling.
+
+### Attempting to Instantiate Notification
+
+Attempting to create an object using:
+
+```java
+Notification notification = new Notification("0241234567", "Hello");
+```
+
+Produces a compiler error similar to:
+
+```text
+Notification is abstract; cannot be instantiated
+```
+
+This happens because Java does not allow objects to be created directly from abstract classes. An object must be created from a concrete subclass that implements the required abstract methods.
+
+
+
+
+
+
