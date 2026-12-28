@@ -3,7 +3,7 @@
 **Name:** Mavis Danquah  
 **Student ID:** 22475283
 
-**GitHub Repository:** [Add your repository link]
+**GitHub Repository:** 
 
 ## Question 1: Encapsulation – Mobile Money Wallet
 
